@@ -1,0 +1,1 @@
+Add photo1.jpg, photo2.jpg, photo3.jpg and our-song.mp3 to this folder. See README.md.
